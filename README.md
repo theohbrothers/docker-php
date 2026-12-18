@@ -13,9 +13,9 @@ Dockerized php with php extension(s), based on [official php images](https://hub
 | `:8.6.1-fpm-alpine`, `:latest` | [View](variants/8.6.1-fpm-alpine) |
 | `:8.6.1-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets` | [View](variants/8.6.1-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets) |
 | `:8.6.1-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug` | [View](variants/8.6.1-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug) |
-| `:8.5.13-fpm-alpine` | [View](variants/8.5.13-fpm-alpine) |
-| `:8.5.13-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets` | [View](variants/8.5.13-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets) |
-| `:8.5.13-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug` | [View](variants/8.5.13-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug) |
+| `:8.5.14-fpm-alpine` | [View](variants/8.5.14-fpm-alpine) |
+| `:8.5.14-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets` | [View](variants/8.5.14-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets) |
+| `:8.5.14-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug` | [View](variants/8.5.14-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug) |
 | `:8.4.28-fpm-alpine` | [View](variants/8.4.28-fpm-alpine) |
 | `:8.4.28-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets` | [View](variants/8.4.28-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets) |
 | `:8.4.28-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug` | [View](variants/8.4.28-fpm-alpine-opcache-mysqli-gd-pdo-memcached-sockets-xdebug) |
